@@ -1,0 +1,6 @@
+{
+  "name": "Pantheon: Olympus Reckoning",
+  "description": "A 3D multiplayer mythic action MMO arena built with Three.js where players wield the weapons and elemental powers of Poseidon, Zeus, Hades, and Ares.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
